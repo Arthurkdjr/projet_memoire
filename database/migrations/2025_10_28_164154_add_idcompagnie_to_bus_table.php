@@ -1,0 +1,30 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::table('bus', function (Blueprint $table) {
+            $table->unsignedBigInteger('idCompagnie')->nullable();
+            $table->foreign('idCompagnie')->references('idCompagnie')->on('compagnies')->onDelete('set null');
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::table('bus', function (Blueprint $table) {
+            $table->dropForeign(['idCompagnie']);
+            $table->dropColumn('idCompagnie');
+        });
+    }
+};

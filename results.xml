@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\xampp\htdocs\transport.laravel-main\transport.laravel-main\phpunit.xml" tests="1" assertions="1" errors="0" failures="1" skipped="0" time="4.923849">
+    <testsuite name="Feature" tests="1" assertions="1" errors="0" failures="1" skipped="0" time="4.923849">
+      <testsuite name="Tests\Feature\ApiTest" file="tests\Feature\ApiTest.php" tests="1" assertions="1" errors="0" failures="1" skipped="0" time="4.923849">
+        <testcase name="API retourne une réponse réussie" file="tests\Feature\ApiTest.php::API retourne une réponse réussie" class="Tests\Feature\ApiTest" classname="Tests.Feature.ApiTest" assertions="1" time="4.923849">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">API retourne une réponse réussieExpected response status code [200] but received 500.
+Failed asserting that 500 is identical to 200.&#13;
+at vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+at vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:174
+at tests\Feature\ApiTest.php:17</failure>
+        </testcase>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>
